@@ -30,6 +30,7 @@ section {
     margin-left: -12px;
     margin-right: -12px;
 }
+
 .col-12 {
     width: 100%;
     padding: 20px;
@@ -44,13 +45,15 @@ section {
     padding: 12px;
     gap: 25px;
 }
-.card-2{
+
+.card-2 {
     max-width: 370px;
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
-img{
+
+img {
     width: 100%;
 }
 
@@ -168,6 +171,7 @@ button {
     color: rgba(255, 255, 255, 1);
     border-color: rgba(37, 218, 197, 1);
     border: none;
+    cursor: pointer;
 }
 
 .phone-no-box {
@@ -203,17 +207,30 @@ form {
     flex-wrap: nowrap;
     gap: 12px;
 }
-.card-3{
+
+.card-3 {
     display: flex;
     flex-direction: column;
     gap: 35px;
 }
-.line{
+
+.line {
     display: flex;
     align-items: center;
     justify-content: left;
     width: 360px;
 }
+
+textarea {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: rgba(21, 20, 57, 0.4);
+    border: 2px solid rgba(235, 234, 237, 1)
+}
+
 @media (min-width:786px) {
     .col-md-6 {
         width: 50%;
